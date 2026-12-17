@@ -1,0 +1,73 @@
+[{
+  "funder_id": "100013970",
+  "name": "Healthwise",
+  "location": "United States",
+  "uri": "https://doi.org/10.13039/100013970",
+  "alt_names": [
+    "Ignite Healthwise, LLC.",
+    "Healthwise Inc.",
+    "Health Systems Incorporated",
+    "Healthwise, Incorporated"
+  ],
+  "tokens": [
+    "healthwise",
+    "ignite",
+    "healthwise",
+    "llc",
+    "healthwise",
+    "inc",
+    "health",
+    "systems",
+    "incorporated",
+    "healthwise",
+    "incorporated"
+  ],
+  "source": "Crossref Funders",
+  "search": "health"
+},
+{
+  "funder_id": "501100000960",
+  "name": "Healthway",
+  "location": "Australia",
+  "uri": "https://doi.org/10.13039/501100000960",
+  "alt_names": [
+    "Western Australian Health Promotion Foundation",
+    "Healthway Official"
+  ],
+  "tokens": [
+    "healthway",
+    "western",
+    "australian",
+    "health",
+    "promotion",
+    "foundation",
+    "healthway",
+    "official"
+  ],
+  "source": "Crossref Funders",
+  "search": "health"
+},
+{
+  "funder_id": "100026520",
+  "name": "Healthline",
+  "location": "United States",
+  "uri": "https://doi.org/10.13039/100026520",
+  "alt_names": [
+    "Healthline Media LLC",
+    "Healthline Media, Inc.",
+    "Healthline Media"
+  ],
+  "tokens": [
+    "healthline",
+    "healthline",
+    "media",
+    "llc",
+    "healthline",
+    "media",
+    "inc",
+    "healthline",
+    "media"
+  ],
+  "source": "Crossref Funders",
+  "search": "health"
+}]

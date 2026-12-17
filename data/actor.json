@@ -1,0 +1,32 @@
+{
+  "actor": "benthepythondev/crossref-funders-scraper",
+  "actor_id": "2ktaKFtloIuyd3HWj",
+  "name": "crossref-funders-scraper",
+  "title": "Crossref Funders Scraper - Research Funding Data",
+  "description": "Scrape Crossref Funder Registry data: funder names, IDs, locations, alternate names and registry URLs.",
+  "categories": [
+    "DEVELOPER_TOOLS",
+    "BUSINESS",
+    "AUTOMATION"
+  ],
+  "store_url": "https://apify.com/benthepythondev/crossref-funders-scraper",
+  "markdown_url": "https://apify.com/benthepythondev/crossref-funders-scraper.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/crossref-funders-scraper",
+  "pricing_events": [
+    {
+      "event": "apify-actor-start",
+      "price_usd": 5e-05,
+      "title": "Actor Start"
+    },
+    {
+      "event": "apify-default-dataset-item",
+      "price_usd": 0.002,
+      "title": "result"
+    }
+  ],
+  "stats": {
+    "total_runs": 148,
+    "total_users": 2
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~crossref-funders-scraper"
+}

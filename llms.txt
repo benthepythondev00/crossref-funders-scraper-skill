@@ -1,0 +1,33 @@
+# Crossref Funders Scraper Agent Skill
+
+> Portable SKILL.md skill for searching the Crossref Open Funder Registry and returning structured rows with funder ID, name, location, DOI URI, alternate names and search tokens through the Crossref Funders Scraper Apify Actor.
+
+## Install
+
+- Command: `npx skills add benthepythondev00/crossref-funders-scraper-skill --skill crossref-funders-scraper -y`
+- Skill file: https://raw.githubusercontent.com/benthepythondev00/crossref-funders-scraper-skill/main/skills/crossref-funders-scraper/SKILL.md
+- Live Actor: https://apify.com/benthepythondev/crossref-funders-scraper
+- MCP endpoint: https://mcp.apify.com/?tools=benthepythondev/crossref-funders-scraper
+
+## What it does
+
+- Inputs: `query` (Crossref search text, default `health`), `maxResults` (1-1000, schema default 25, Console prefill 10)
+- Returns one JSON row per funder: `funder_id`, `name`, `location`, `uri`, `alt_names`, `tokens`, `source`, `search`
+- Source: Crossref Open Funder Registry via `https://api.crossref.org/funders` (45,761 funders on 2026-12-17)
+- Search is relevance-ranked and fuzzy; verify `name`, `alt_names` and `location` before trusting a match
+- Rows are funder registry metadata, not awarded grants, amounts or publications
+- Local filters in the bundled CLI: `--name`, `--location`, `--funder-id`
+- A zero-match query returns an empty dataset and still charges the start event
+- Bundled CLI: `skills/crossref-funders-scraper/scripts/query_crossref_funders.py` (standard library only, dry run supported)
+- Pricing: $0.002 per returned funder plus $0.00005 Actor Start on the Apify Free plan at 512 MB ($0.0018 Bronze, $0.0017 Silver, $0.0016 Gold); cap each run with `maxTotalChargeUsd`
+
+## Reference
+
+- Actor inputs: https://raw.githubusercontent.com/benthepythondev00/crossref-funders-scraper-skill/main/skills/crossref-funders-scraper/references/actor-inputs.md
+- Output fields: https://raw.githubusercontent.com/benthepythondev00/crossref-funders-scraper-skill/main/skills/crossref-funders-scraper/references/output-fields.md
+- Crossref funders API notes: https://raw.githubusercontent.com/benthepythondev00/crossref-funders-scraper-skill/main/skills/crossref-funders-scraper/references/crossref-funders-api.md
+- Repository: https://github.com/benthepythondev00/crossref-funders-scraper-skill
+
+## Attribution
+
+Built by Ben (benthepythondev on Apify): https://apify.com/benthepythondev
